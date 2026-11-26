@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300" role="img" aria-label="Education and certificates">
+<title>Education and certificates</title><desc>License in Web Development and Multimedia at ISET Sidi Bouzid; DevOps and AI certificates from 9antra The Bridge; AITD participation.</desc>
+<defs><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d77f1"/><stop offset=".5" stop-color="#8B9EFF"/><stop offset="1" stop-color="#8e54b7"/></linearGradient><radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="440" cy="0" r="300"><stop offset="0" stop-color="#8e54b7" stop-opacity="0.18"/><stop offset="1" stop-color="#8e54b7" stop-opacity="0"/></radialGradient></defs>
+<style>.s{font-family:Inter,'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}.f{font-family:Georgia,'Times New Roman',serif}.m{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".5" y=".5" width="439" height="299" rx="18" fill="#151F33" stroke="#293750"/>
+<rect x=".5" y=".5" width="439" height="299" rx="18" fill="url(#gl)"/>
+<text x="28" y="42" class="m" font-size="12" fill="#8B9EFF" letter-spacing="3" font-weight="700">EDUCATION &amp; CERTIFICATES</text>
+<text x="28" y="86" class="f" font-size="22" fill="#F1F4FC" >License in Web Development</text>
+<text x="28" y="112" class="f" font-size="22" fill="#F1F4FC" >&amp; Multimedia</text>
+<text x="28" y="136" class="m" font-size="12.5" fill="#55C5E8" >ISET Sidi Bouzid  ·  2025–2026</text>
+<rect x="33.2" y="170" width="1.6" height="86" fill="#293750"/>
+<circle cx="34" cy="175" r="4.5" fill="#151F33" stroke="#8B9EFF" stroke-width="2"/><text x="52" y="180" class="s" font-size="14.5" fill="#F1F4FC" font-weight="600">DevOps</text><text x="52" y="199" class="s" font-size="12.5" fill="#8A97B0" >9antra — The Bridge  ·  2 months  ·  Mar 2026</text>
+<circle cx="34" cy="219" r="4.5" fill="#151F33" stroke="#55C5E8" stroke-width="2"/><text x="52" y="224" class="s" font-size="14.5" fill="#F1F4FC" font-weight="600">AI — Recommendation System</text><text x="52" y="243" class="s" font-size="12.5" fill="#8A97B0" >9antra — The Bridge  ·  May 2026</text>
+<circle cx="34" cy="263" r="4.5" fill="#151F33" stroke="#8e54b7" stroke-width="2"/><text x="52" y="268" class="s" font-size="14.5" fill="#F1F4FC" font-weight="600">AITD participation</text><text x="52" y="287" class="s" font-size="12.5" fill="#8A97B0" >ISET Sidi Bouzid  ·  Dec 2025</text>
+</svg>

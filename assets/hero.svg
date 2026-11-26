@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Taha Ben Romdhane, Software Engineer, mobile and web">
+<title>Taha Ben Romdhane, Software Engineer, mobile and web</title><desc>Hero banner with name, role, location and an orbit-and-code-window illustration.</desc>
+<defs><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d77f1"/><stop offset=".5" stop-color="#8B9EFF"/><stop offset="1" stop-color="#8e54b7"/></linearGradient>
+<clipPath id="cl"><rect x=".5" y=".5" width="1199" height="419" rx="22"/></clipPath>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 H 0 V 40" fill="none" stroke="#293750" stroke-opacity=".55" stroke-width="1"/></pattern>
+<linearGradient id="fg" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset=".45" stop-color="#555"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="fade"><rect width="1200" height="420" fill="url(#fg)"/></mask>
+<radialGradient id="g1"><stop offset="0" stop-color="#0d77f1" stop-opacity=".32"/><stop offset=".6" stop-color="#8e54b7" stop-opacity=".1"/><stop offset="1" stop-color="#8e54b7" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#8e54b7" stop-opacity=".3"/><stop offset="1" stop-color="#8e54b7" stop-opacity="0"/></radialGradient></defs>
+<style>.s{font-family:Inter,'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}.f{font-family:Georgia,'Times New Roman',serif}.m{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fl{50%{transform:translateY(-6px)}}
+@keyframes br{50%{opacity:.55}}
+@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pg{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.2);opacity:0}}
+.spin{transform-origin:935px 212px;animation:spin 90s linear infinite}
+.fl{animation:fl 7s ease-in-out infinite}.fl2{animation:fl 9s ease-in-out -3s infinite}
+.breathe{animation:br 9s ease-in-out infinite}.breathe2{animation:br 11s ease-in-out -4s infinite}
+.blink{animation:bl 1.1s steps(1) infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:pg 3.2s ease-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".5" y=".5" width="1199" height="419" rx="22" fill="#0B1020"/>
+<g clip-path="url(#cl)"><rect x=".5" y=".5" width="1199" height="419" fill="url(#grid)" mask="url(#fade)"/>
+<circle class="breathe" cx="935" cy="212" r="380" fill="url(#g1)"/>
+<circle class="breathe2" cx="90" cy="440" r="340" fill="url(#g2)"/>
+
+<!-- orbit system -->
+<g class="spin"><circle cx="935" cy="212" r="188" fill="none" stroke="#293750" stroke-width="1.5" stroke-dasharray="3 9"/>
+<circle cx="1123" cy="212" r="6" fill="#8B9EFF"/><circle cx="841" cy="375" r="4.5" fill="#55C5E8"/><circle cx="841" cy="49" r="3.5" fill="#8e54b7"/></g>
+<g transform="rotate(-22 935 212)"><ellipse cx="935" cy="212" rx="228" ry="78" fill="none" stroke="url(#sig)" stroke-opacity=".55" stroke-width="1.5"/>
+<circle r="6" fill="#8B9EFF"><animateMotion dur="26s" repeatCount="indefinite" path="M 707 212 a 228 78 0 1 1 456 0 a 228 78 0 1 1 -456 0"/></circle></g>
+
+<!-- code window -->
+<g>
+<rect x="795" y="128" width="280" height="168" rx="14" fill="#151F33" stroke="#293750"/>
+<path d="M 795 160 V 142 a 14 14 0 0 1 14 -14 H 1061 a 14 14 0 0 1 14 14 V 160 Z" fill="#1B2940"/>
+<circle cx="815" cy="144" r="4" fill="#8A97B0" fill-opacity=".6"/><circle cx="829" cy="144" r="4" fill="#8A97B0" fill-opacity=".6"/><circle cx="843" cy="144" r="4" fill="#8A97B0" fill-opacity=".6"/>
+<text x="1063" y="148" class="m" font-size="11" fill="#8A97B0" text-anchor="end">taha.ts</text>
+<g class="m" font-size="13.5">
+<text x="815" y="184"><tspan fill="#B79BE0">const</tspan><tspan fill="#F1F4FC"> taha</tspan><tspan fill="#8A97B0"> = {</tspan></text>
+<text x="815" y="208"><tspan fill="#8A97B0">  role: </tspan><tspan fill="#55C5E8">"Software Engineer"</tspan><tspan fill="#8A97B0">,</tspan></text>
+<text x="815" y="232"><tspan fill="#8A97B0">  from: </tspan><tspan fill="#55C5E8">"database schema"</tspan><tspan fill="#8A97B0">,</tspan></text>
+<text x="815" y="256"><tspan fill="#8A97B0">  to: </tspan><tspan fill="#55C5E8">"pixel"</tspan><tspan fill="#8A97B0">,</tspan></text>
+<text x="815" y="280" fill="#8A97B0">};</text>
+</g>
+<rect class="blink" x="835" y="268" width="8" height="14" fill="#8B9EFF"/>
+</g>
+
+<!-- floating tags -->
+<g class="fl"><rect x="745" y="326" width="74" height="26" rx="13" fill="#151F33" stroke="#293750"/><circle cx="762" cy="339" r="3.5" fill="#55C5E8"/><text x="772" y="343.5" class="m" font-size="12" fill="#F1F4FC" >schema</text></g>
+<g class="fl2"><rect x="1042" y="322" width="74" height="26" rx="13" fill="#151F33" stroke="#293750"/><circle cx="1059" cy="335" r="3.5" fill="#8B9EFF"/><text x="1069" y="339.5" class="m" font-size="12" fill="#F1F4FC" >mobile</text></g>
+<g class="fl2"><rect x="1062" y="88" width="56" height="26" rx="13" fill="#151F33" stroke="#293750"/><circle cx="1079" cy="101" r="3.5" fill="#8e54b7"/><text x="1089" y="105.5" class="m" font-size="12" fill="#F1F4FC" >web</text></g>
+<g class="fl"><rect x="760" y="82" width="64" height="26" rx="13" fill="#151F33" stroke="#293750"/><circle cx="777" cy="95" r="3.5" fill="#0d77f1"/><text x="787" y="99.5" class="m" font-size="12" fill="#F1F4FC" >pixel</text></g>
+
+<!-- text -->
+<circle cx="76" cy="104" r="4" fill="#8B9EFF"/><circle class="ping" cx="76" cy="104" r="4" fill="none" stroke="#8B9EFF"/>
+<text x="92" y="109" class="m" font-size="14" fill="#8B9EFF" letter-spacing="2.4">SOFTWARE ENGINEER  ·  MOBILE &amp; WEB</text>
+<text x="72" y="196" class="f" font-size="68" fill="#F1F4FC" letter-spacing="-1">Taha Ben <tspan font-style="italic" fill="url(#sig)">Romdhane</tspan></text>
+<text x="74" y="246" class="s" font-size="23" fill="#A6B1C5" >Engineering digital tools that simplify</text>
+<text x="74" y="277" class="s" font-size="23" fill="#A6B1C5" >human complexity.</text>
+<path d="M 74 322 a 6 6 0 1 1 12 0 c 0 5 -6 11 -6 11 s -6 -6 -6 -11 z" fill="none" stroke="#55C5E8" stroke-width="1.6"/><circle cx="80" cy="322" r="2" fill="#55C5E8"/>
+<text x="98" y="328" class="m" font-size="15" fill="#F1F4FC" >Tunis, Tunisia</text>
+<rect x="232" y="313" width="1" height="20" fill="#293750"/>
+<text x="250" y="328" class="m" font-size="15" fill="#A6B1C5" >Web Development student · ISET</text>
+<rect x="72" y="362" width="64" height="3" rx="1.5" fill="url(#sig)"/>
+</g><rect x=".5" y=".5" width="1199" height="419" rx="22" fill="none" stroke="#293750"/>
+
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" role="img" aria-label="Open to collaborating on projects">
+<title>Open to collaborating on projects</title><desc>Based in Tunis, Tunisia. Web Development student at ISET. Open to collaborating on projects.</desc>
+<defs><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d77f1"/><stop offset=".5" stop-color="#8B9EFF"/><stop offset="1" stop-color="#8e54b7"/></linearGradient><radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="0" cy="120" r="520"><stop offset="0" stop-color="#55C5E8" stop-opacity="0.14"/><stop offset="1" stop-color="#55C5E8" stop-opacity="0"/></radialGradient></defs>
+<style>.s{font-family:Inter,'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}.f{font-family:Georgia,'Times New Roman',serif}.m{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace}@keyframes pg{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.4);opacity:0}}.ping{transform-box:fill-box;transform-origin:center;animation:pg 3s ease-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".5" y=".5" width="879" height="119" rx="18" fill="#151F33" stroke="#293750"/>
+<rect x=".5" y=".5" width="879" height="119" rx="18" fill="url(#gl)"/>
+<circle cx="44" cy="40" r="5" fill="#55C5E8"/><circle class="ping" cx="44" cy="40" r="5" fill="none" stroke="#55C5E8"/>
+<text x="60" y="45" class="m" font-size="12" fill="#55C5E8" letter-spacing="3" font-weight="700">OPEN TO</text>
+<text x="40" y="92" class="f" font-size="31" fill="#F1F4FC" letter-spacing="-.4">Collaborating on projects.</text>
+<rect x="560" y="28" width="1" height="64" fill="#293750"/>
+<path d="M 596 49 a 7 7 0 1 1 14 0 c 0 6 -7 13 -7 13 s -7 -7 -7 -13 z" fill="none" stroke="#8B9EFF" stroke-width="1.6"/><circle cx="603" cy="49" r="2.4" fill="#8B9EFF"/>
+<text x="622" y="54" class="m" font-size="14" fill="#F1F4FC" >Tunis, Tunisia</text>
+<text x="596" y="90" class="m" font-size="13" fill="#A6B1C5" >Web Development student at ISET</text>
+</svg>

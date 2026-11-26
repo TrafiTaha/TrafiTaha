@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="28" viewBox="0 0 880 28" role="img" aria-label="Divider">
+<title>Divider</title><desc>Decorative animated separator</desc>
+<defs><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d77f1"/><stop offset=".5" stop-color="#8B9EFF"/><stop offset="1" stop-color="#8e54b7"/></linearGradient><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#293750" stop-opacity="0"/><stop offset=".5" stop-color="#8B9EFF" stop-opacity=".7"/><stop offset="1" stop-color="#293750" stop-opacity="0"/></linearGradient></defs>
+<style>.s{font-family:Inter,'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}.f{font-family:Georgia,'Times New Roman',serif}.m{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x="40" y="13" width="800" height="2" rx="1" fill="url(#ln)"/>
+<rect x="426" y="8" width="12" height="12" rx="2" fill="none" stroke="#8B9EFF" transform="rotate(45 432 14)"/>
+<rect x="442" y="10" width="8" height="8" rx="1.5" fill="url(#sig)" transform="rotate(45 446 14)"/>
+<circle r="3" cy="14" fill="#55C5E8"><animate attributeName="cx" values="60;820;60" dur="14s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290" role="img" aria-label="Agrisol project card">
+<title>Agrisol project card</title><desc>Agriculture company website with catalog, map and admin dashboard.</desc>
+<defs><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d77f1"/><stop offset=".5" stop-color="#8B9EFF"/><stop offset="1" stop-color="#8e54b7"/></linearGradient><radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="420" cy="20" r="300"><stop offset="0" stop-color="#4FD1A5" stop-opacity="0.26"/><stop offset="1" stop-color="#4FD1A5" stop-opacity="0"/></radialGradient></defs>
+<style>.s{font-family:Inter,'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}.f{font-family:Georgia,'Times New Roman',serif}.m{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace}@keyframes bob{50%{transform:translateY(-4px)}}@keyframes rot{to{transform:rotate(360deg)}}@keyframes wv{50%{transform:scaleY(.55)}}
+.bob{animation:bob 6s ease-in-out infinite}.bob2{animation:bob 7.5s ease-in-out -2s infinite}.rot{animation:rot 40s linear infinite}
+.wv{transform-box:fill-box;transform-origin:center;animation:wv 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".5" y=".5" width="479" height="289" rx="18" fill="#151F33" stroke="#293750"/>
+<rect x=".5" y=".5" width="479" height="289" rx="18" fill="url(#gl)"/>
+<rect x="28" y="24" width="28" height="3" rx="1.5" fill="#4FD1A5"/>
+<text x="28" y="52" class="m" font-size="11.5" fill="#4FD1A5" letter-spacing="2.4" font-weight="700">WEB · ADMIN</text>
+<text x="452" y="52" class="m" font-size="11.5" fill="#8A97B0" text-anchor="end">04 / 06</text>
+<g transform="translate(394 110) scale(.84)"><clipPath id="cp"><rect x="-58" y="-52" width="116" height="104" rx="14"/></clipPath>
+<rect x="-58" y="-52" width="116" height="104" rx="14" fill="#1B2940" stroke="#4FD1A5" stroke-opacity=".6"/>
+<g clip-path="url(#cp)"><circle cx="30" cy="-22" r="13" fill="#4FD1A5" fill-opacity=".55"/>
+<path d="M -60 12 Q -30 -8 0 8 T 60 6 V 60 H -60 Z" fill="#4FD1A5" fill-opacity=".18"/>
+<path d="M -60 30 Q -26 12 4 28 T 60 24 V 60 H -60 Z" fill="#4FD1A5" fill-opacity=".32"/>
+<path d="M -60 -8 H 60 M -60 18 H 60 M -20 -60 V 60 M 22 -60 V 60" stroke="#4FD1A5" stroke-opacity=".12"/></g>
+<g class="bob"><path d="M -14 -6 a 11 11 0 1 1 22 0 c 0 9 -11 20 -11 20 s -11 -11 -11 -20 z" fill="#0B1020" stroke="#4FD1A5" stroke-width="2"/><circle cx="-3" cy="-6" r="4" fill="#4FD1A5"/></g></g>
+<text x="28" y="118" class="f" font-size="38" fill="#F1F4FC" letter-spacing="-.6">Agrisol</text>
+<text x="28" y="168" class="s" font-size="14.5" fill="#A6B1C5" >Website for an agriculture company in Tunisia.</text>
+<text x="28" y="190" class="s" font-size="14.5" fill="#A6B1C5" >Catalog, interactive map, admin, EN / FR / AR.</text>
+<rect x="28" y="240" width="73" height="24" rx="12" fill="#4FD1A5" fill-opacity=".12" stroke="#4FD1A5" stroke-opacity=".4"/><text x="64.5" y="256" text-anchor="middle" class="m" font-size="12" fill="#F1F4FC">Angular</text><rect x="109" y="240" width="73" height="24" rx="12" fill="#4FD1A5" fill-opacity=".12" stroke="#4FD1A5" stroke-opacity=".4"/><text x="145.5" y="256" text-anchor="middle" class="m" font-size="12" fill="#F1F4FC">Node.js</text><rect x="190" y="240" width="73" height="24" rx="12" fill="#4FD1A5" fill-opacity=".12" stroke="#4FD1A5" stroke-opacity=".4"/><text x="226.5" y="256" text-anchor="middle" class="m" font-size="12" fill="#F1F4FC">Express</text><rect x="271" y="240" width="73" height="24" rx="12" fill="#4FD1A5" fill-opacity=".12" stroke="#4FD1A5" stroke-opacity=".4"/><text x="307.5" y="256" text-anchor="middle" class="m" font-size="12" fill="#F1F4FC">MongoDB</text>
+</svg>
